@@ -8,8 +8,12 @@ const Sidebar = ({ profile, streakData, onFinishWorkout, projections }) => {
           <Activity className="w-8 h-8 md:w-10 md:h-10" />
         </div>
         <div>
-          <h1 className="text-xl md:text-2xl font-black tracking-tight text-chrome-text">Antigravity AI</h1>
-          <p className="text-xs text-chrome-gray uppercase tracking-widest font-bold mt-1">Health & Wellness</p>
+            <h2 className="text-[10px] font-black tracking-[4px] text-chrome-accent uppercase leading-tight">
+              Qreatip Body AI
+            </h2>
+            <div className="text-[8px] text-chrome-text-dim font-bold tracking-[2px] mt-1">
+              DATA ANALYTICS STABLE
+            </div>
         </div>
       </div>
 

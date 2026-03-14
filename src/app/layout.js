@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Antigravity AI | Health Analytics",
-  description: "Advanced biometric evaluation and health optimization system.",
+  title: "Qreatip Body AI | Health Analytics",
+  description: "Advanced biometric health and performance dashboard powered by Qreatip Body AI.",
 };
 
 export default function RootLayout({ children }) {

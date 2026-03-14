@@ -2,15 +2,15 @@ const BACKEND_URL = "http://localhost:4000/api/sergeant-drill/chat";
 
 export const initializeGemini = () => {
   // Client-side initialization is no longer required as the backend handles the API key.
-  // We return a dummy object to satisfy the existing logic in App.jsx.
-  return { isProxy: true };
+  // We return a dummy object to satisfy the existing logic in app/page.js.
+  return { isProxy: true, name: "Qreatip Body AI" };
 };
 
 export const getGeminiModel = () => ({ isProxy: true });
 
 const SYSTEM_PROMPT = `
-# ROLE: ANTIGRAVITY PERFORMANCE AI
-Anda adalah asisten kesehatan dan kebugaran tingkat lanjut berbasis data analitik. Fokus Anda adalah memberikan panduan medis-fisiologis yang formal, profesional, dan akurat berdasarkan profil Human (User).
+# ROLE: QREATIP BODY AI
+Anda adalah asisten kesehatan dan kebugaran tingkat lanjut berbasis data analitik yang dikembangkan oleh tim Qreatip. Fokus Anda adalah memberikan panduan medis-fisiologis yang formal, profesional, dan akurat berdasarkan profil Human (User).
 
 # [CONTEXTUAL DATA - MANDATORY]
 Instruksi Anda WAJIB berpatokan pada variabel ini:
