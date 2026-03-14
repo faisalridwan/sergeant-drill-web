@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chrome-bg: #F8FAFC;
+  --color-chrome-card: #FFFFFF;
+  --color-chrome-text: #0F172A;
+  --color-chrome-border: #E2E8F0;
+  --color-chrome-accent: #FF6B00;
+  --color-chrome-gray: #64748B;
+  --color-chrome-success: #10B981;
+
+  --shadow-chrome: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-chrome-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-chrome-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-chrome-accent: 0 0 20px -5px rgba(255, 107, 0, 0.3);
+
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  --animate-shake: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+@keyframes shake {
+  10%, 90% { transform: translate3d(-1px, 0, 0); }
+  20%, 80% { transform: translate3d(2px, 0, 0); }
+  30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+  40%, 60% { transform: translate3d(4px, 0, 0); }
+}
+
+@layer base {
+  body {
+    background-color: var(--color-chrome-bg);
+    color: var(--color-chrome-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: var(--font-sans);
+  }
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
